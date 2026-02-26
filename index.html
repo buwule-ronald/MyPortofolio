@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Buwule Ronald | Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins', sans-serif;
+}
+
+body{
+    background:#f4f6f5;
+    color:#333;
+}
+
+/* ================= HERO ================= */
+
+.hero{
+    position:relative;
+    background:linear-gradient(to right, rgba(16,72,60,0.95) 50%, transparent 50%);
+    min-height:85vh;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:60px 8%;
+    overflow:hidden;
+}
+
+.hero-content{
+    width:50%;
+    color:white;
+    z-index:2;
+}
+
+.hero-content h1{
+    font-size:2.8rem;
+    font-weight:700;
+}
+
+.hero-content h3{
+    margin:15px 0;
+    font-weight:400;
+}
+
+.hero-content p{
+    margin-top:15px;
+    line-height:1.6;
+    max-width:500px;
+}
+
+.hero-image{
+    width:45%;
+    position:relative;
+}
+
+.hero-image img{
+    width:100%;
+    border-radius:10px;
+}
+
+/* Curved White Bottom */
+.hero::after{
+    content:"";
+    position:absolute;
+    bottom:-1px;
+    left:0;
+    width:100%;
+    height:120px;
+    background:#f4f6f5;
+    border-top-left-radius:100% 80px;
+    border-top-right-radius:100% 80px;
+}
+
+/* ================= MAIN ================= */
+
+.main{
+    padding:60px 8%;
+    display:grid;
+    grid-template-columns:2fr 1fr;
+    gap:40px;
+}
+
+.section-title{
+    font-size:2rem;
+    margin-bottom:20px;
+    color:#1c3f37;
+}
+
+.about p{
+    line-height:1.7;
+}
+
+/* ================= CONTACT CARD ================= */
+
+.contact-card{
+    background:rgba(16,72,60,0.95);
+    padding:25px;
+    border-radius:20px;
+    color:white;
+    position:relative;
+    overflow:hidden;
+}
+
+.contact-card img{
+    position:absolute;
+    right:0;
+    bottom:0;
+    width:45%;
+    opacity:0.4;
+}
+
+.socials{
+    display:flex;
+    gap:12px;
+    margin:15px 0;
+}
+
+.socials a{
+    width:40px;
+    height:40px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    background:white;
+    color:#10483c;
+    border-radius:8px;
+    text-decoration:none;
+}
+
+.contact-card input,
+.contact-card textarea{
+    width:100%;
+    padding:12px;
+    margin:8px 0;
+    border:none;
+    border-radius:8px;
+}
+
+.contact-card button{
+    width:100%;
+    padding:12px;
+    background:#0b2f27;
+    border:none;
+    color:white;
+    border-radius:8px;
+    cursor:pointer;
+    font-weight:600;
+}
+
+/* ================= PROJECTS ================= */
+
+.projects{
+    padding:40px 8% 80px;
+}
+
+.project-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:25px;
+    margin-top:30px;
+}
+
+.project-card{
+    background:white;
+    padding:25px;
+    border-radius:20px;
+    text-align:center;
+    box-shadow:0 5px 20px rgba(0,0,0,0.05);
+}
+
+.project-card span{
+    display:inline-block;
+    background:#1c3f37;
+    color:white;
+    padding:5px 15px;
+    border-radius:20px;
+    margin-bottom:15px;
+    font-size:0.8rem;
+}
+
+.project-card i{
+    font-size:40px;
+    margin-bottom:15px;
+    color:#1c3f37;
+}
+
+.project-card p{
+    margin-top:10px;
+    font-size:0.9rem;
+}
+
+/* ================= FOOTER ================= */
+
+footer{
+    background:#1c3f37;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media(max-width:1024px){
+    .hero{
+        flex-direction:column;
+        text-align:center;
+        background:#10483c;
+    }
+
+    .hero-content,
+    .hero-image{
+        width:100%;
+    }
+
+    .hero-image{
+        margin-top:30px;
+    }
+
+    .main{
+        grid-template-columns:1fr;
+    }
+
+    .project-grid{
+        grid-template-columns:repeat(2,1fr);
+    }
+}
+
+@media(max-width:768px){
+    .project-grid{
+        grid-template-columns:1fr;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- HERO -->
+<section class="hero">
+    <div class="hero-content">
+        <h1>Hello, I'm Buwule Ronald</h1>
+        <h3>Software Developer | Python | Flutter | Web</h3>
+        <p>
+            Skilled software developer specializing in Python, Flutter, and web technologies.
+            Passionate about code, creativity, and building impactful applications.
+        </p>
+    </div>
+
+    <div class="hero-image">
+        <img src="IMG-20260226-WA0001.jpg" alt="Buwule Ronald">
+    </div>
+</section>
+
+<!-- ABOUT + CONTACT -->
+<section class="main">
+    <div class="about">
+        <h2 class="section-title">About Me</h2>
+        <p>
+            I'm a passionate software developer with a strong background in Python, Flutter,
+            and front-end web development. I have experience building dynamic and responsive
+            applications that solve real-world problems. I am dedicated to continuous learning
+            and leveraging the latest technologies to create efficient and user-friendly solutions.
+        </p>
+    </div>
+
+    <div class="contact-card">
+        <h3>Connect with Me</h3>
+
+       
+
+        <input type="text" placeholder="Name">
+        <input type="email" placeholder="Email">
+        <textarea rows="4" placeholder="Message"></textarea>
+        <button onclick="sendMessage()">Send Message</button>
+
+        <img src="your-image.jpg" alt="">
+    </div>
+</section>
+
+<!-- PROJECTS -->
+<section class="projects">
+    <h2 class="section-title">Projects</h2>
+
+    <div class="project-grid">
+        <div class="project-card">
+            <span>2 Projects</span>
+            <i class="fab fa-python"></i>
+            <h3>Python Projects</h3>
+            <p>Custom scripts and applications built with Python</p>
+        </div>
+
+        <div class="project-card">
+            <span>3 Projects</span>
+            <i class="fab fa-html5"></i>
+            <h3>Web Development</h3>
+            <p>Dynamic websites created using HTML, CSS, and JavaScript.</p>
+        </div>
+
+        <div class="project-card">
+            <span>1 Project</span>
+            <i class="fas fa-mobile-alt"></i>
+            <h3>Flutter Apps</h3>
+            <p>Cross-platform mobile apps developed using Flutter.</p>
+        </div>
+    </div>
+</section>
+
+<footer>
+    © 2024 - Buwule Ronald, All rights reserved.
+</footer>
+
+<script>
+function sendMessage(){
+    alert("Message Sent Successfully!");
+}
+</script>
+
+</body>
+</html>
+
